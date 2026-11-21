@@ -500,6 +500,8 @@
 
 
   /* ---------- Sticky mobile call bar ---------- */
+  .chip-hot{ background:#2FD1E8 !important; color:#0F263C !important; border-color:#2FD1E8 !important; font-weight:600; }
+  .chip-hot svg{ color:#0F263C; }
   .call-bar{ display:none; }
   @media (max-width:760px){
     .call-bar{ display:flex; position:fixed; left:0; right:0; bottom:0; z-index:50; background:var(--ink); padding:10px 16px calc(10px + env(safe-area-inset-bottom,0px)); gap:10px; box-shadow:0 -8px 24px rgba(0,0,0,.25); }
@@ -784,6 +786,7 @@
     .contact-grid{ grid-template-columns:1fr; }
   }
 </style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How soon can you come to Bucyrus?", "acceptedAnswer": {"@type": "Answer", "text": "Often the same day. We\u2019re 15 minutes away and pass through Bucyrus regularly."}}, {"@type": "Question", "name": "Is there a travel charge in Bucyrus?", "acceptedAnswer": {"@type": "Answer", "text": "$75 flat on one-time jobs, like everywhere within an hour of Galion. None at all on recurring service."}}, {"@type": "Question", "name": "Do you serve New Washington, Crestline and Upper Sandusky?", "acceptedAnswer": {"@type": "Answer", "text": "Yes \u2014 New Washington, Crestline and Upper Sandusky each have a page."}}, {"@type": "Question", "name": "Can I bring boxes to a Shred Day instead?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Community Shred Days are free to the public with a per-car limit. Dates are posted on our Shred Days page as soon as they\u2019re set."}}]}</script>
 </head>
 <body>
 
@@ -821,7 +824,7 @@
       <a href="/pricing/#estimate"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2" stroke="currentColor" stroke-width="1.8"/><path d="M7 8h4M7 12h4M7 16h4M15 8h2M15 12h2M15 16h2" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>Office pickups</a>
       <a href="/pricing/#estimate"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="5" y="3" width="14" height="18" rx="2" stroke="currentColor" stroke-width="1.8"/><path d="M8 7h8M8 12h2M12 12h2M16 12h0M8 16h2M12 16h2M16 16h0" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>Get a price</a>
       <a href="/service-area/" aria-current="page"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 22s7-6.2 7-12a7 7 0 1 0-14 0c0 5.8 7 12 7 12z" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="10" r="2.4" stroke="currentColor" stroke-width="1.8"/></svg>Serve my town?</a>
-      <a href="/shred-days/"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2" stroke="currentColor" stroke-width="1.8"/><path d="M3 10h18M8 3v4M16 3v4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>Host a Shred Day</a>
+      <a href="/shred-days/#upcoming" class="chip-hot"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2" stroke="currentColor" stroke-width="1.8"/><path d="M3 10h18M8 3v4M16 3v4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>Free Shred Day &middot; Oct 20</a>
       <a href="/compliance/"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 2l8 3v6c0 5-3.5 9.5-8 11-4.5-1.5-8-6-8-11V5l8-3z" stroke="currentColor" stroke-width="1.8"/></svg>Rules for my business</a>
     </div>
   </div>
@@ -871,6 +874,27 @@
     </div>
   </section>
 
+
+  <section class="block">
+    <div class="wrap two-col" style="align-items:start;">
+      <div>
+        <h2 style="font-size:1.5rem;">Shredding in Bucyrus: how it usually goes</h2>
+        <p>Bucyrus is our home county seat, 15 minutes up State Route 19. The courthouse square, the county offices, the attorneys and title agents around them, the hospital on the west side, and the farm businesses in every direction &mdash; this is the town we can reach fastest of anywhere we serve.</p><p>We&rsquo;re members of the Crawford County Chamber and shredded at the Chamber&rsquo;s free community Shred Day at Bucyrus United Methodist Church in October 2026. If you missed it, the next one will be <a href="/shred-days/#upcoming">listed here</a> &mdash; or we can just come to your house.</p><p>Because it&rsquo;s so close, Bucyrus is where we can do things other companies can&rsquo;t: a small job squeezed in between two stops the same day, or a console emptied the afternoon you call.</p>
+        <h2 style="font-size:1.5rem; margin-top:28px;">What Bucyrus customers typically pay</h2>
+        <div style="overflow-x:auto;">
+          <table class="retention">
+            <thead><tr><th>Job</th><th>Price from our rate sheet</th></tr></thead>
+            <tbody><tr><td>A county-seat law office, one console, monthly</td><td><strong>$80 a month with the surcharge, $65 without &mdash; container included</strong></td></tr><tr><td>A family clearing a parent&rsquo;s house, 12 boxes</td><td><strong>$110 plus $75 travel &mdash; about 20 minutes, certificate signed on the tailgate</strong></td></tr><tr><td>A farm operation&rsquo;s old financial records, 25 boxes</td><td><strong>$214 plus $75 travel and the surcharge &mdash; done on the barn apron</strong></td></tr></tbody>
+          </table>
+        </div>
+        <p style="font-size:.9rem; color:var(--slate); margin-top:10px;">$10 a box, $8 after the seventh, $75 flat travel, and a $15 fuel surcharge only while regional diesel is above $5.80. Every number is on the <a href="/pricing/">pricing page</a>, and the <a href="/pricing/#estimate">calculator</a> gives you the exact total.</p>
+      </div>
+      <div>
+        <h2 style="font-size:1.5rem;">Bucyrus questions</h2>
+        <div class="faq-list"><details class="faq-item"><summary>How soon can you come to Bucyrus?<span class="plus" aria-hidden="true"></span></summary><p class="faq-a">Often the same day. We&rsquo;re 15 minutes away and pass through Bucyrus regularly.</p></details><details class="faq-item"><summary>Is there a travel charge in Bucyrus?<span class="plus" aria-hidden="true"></span></summary><p class="faq-a">$75 flat on one-time jobs, like everywhere within an hour of Galion. None at all on recurring service.</p></details><details class="faq-item"><summary>Do you serve New Washington, Crestline and Upper Sandusky?<span class="plus" aria-hidden="true"></span></summary><p class="faq-a">Yes &mdash; <a href="/paper-shredding-new-washington-oh/">New Washington</a>, <a href="/paper-shredding-crestline-oh/">Crestline</a> and <a href="/paper-shredding-upper-sandusky-oh/">Upper Sandusky</a> each have a page.</p></details><details class="faq-item"><summary>Can I bring boxes to a Shred Day instead?<span class="plus" aria-hidden="true"></span></summary><p class="faq-a">Yes. Community Shred Days are free to the public with a per-car limit. Dates are posted on our <a href="/shred-days/">Shred Days page</a> as soon as they&rsquo;re set.</p></details></div>
+      </div>
+    </div>
+  </section>
   <section class="block tight">
     <div class="wrap">
       <h2 style="font-size:1.3rem;">Towns we serve around Bucyrus</h2>
@@ -938,6 +962,7 @@
         <li><a href="/pricing/#volume">How Much Do I Have?</a></li>
         <li><a href="/pricing/#calculator">Cost of Shredding It Yourself</a></li>
         <li><a href="/what-to-shred/">What to Shred &amp; What to Keep</a></li>
+        <li><a href="/home-shredder-vs-professional/">Home Shredder vs. Professional</a></li>
         <li><a href="/compliance/">Compliance &amp; Privacy Laws</a></li>
         <li><a href="/case-studies/">Case Studies</a></li>
         <li><a href="/certificate-of-destruction/">Certificate of Destruction</a></li>

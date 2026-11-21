@@ -500,6 +500,8 @@
 
 
   /* ---------- Sticky mobile call bar ---------- */
+  .chip-hot{ background:#2FD1E8 !important; color:#0F263C !important; border-color:#2FD1E8 !important; font-weight:600; }
+  .chip-hot svg{ color:#0F263C; }
   .call-bar{ display:none; }
   @media (max-width:760px){
     .call-bar{ display:flex; position:fixed; left:0; right:0; bottom:0; z-index:50; background:var(--ink); padding:10px 16px calc(10px + env(safe-area-inset-bottom,0px)); gap:10px; box-shadow:0 -8px 24px rgba(0,0,0,.25); }
@@ -784,6 +786,7 @@
     .contact-grid{ grid-template-columns:1fr; }
   }
 </style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Do you have a Mansfield office?", "acceptedAnswer": {"@type": "Answer", "text": "No \u2014 we\u2019re 100% mobile, based in Galion, 20 minutes west. The truck is the office. There\u2019s nothing to drive to, and your paper never goes anywhere to be shredded later."}}, {"@type": "Question", "name": "How fast can you get to Mansfield?", "acceptedAnswer": {"@type": "Answer", "text": "Usually same-day or next-day. Recurring consoles are on a set schedule, and if one fills early we add a stop."}}, {"@type": "Question", "name": "Do you serve Ontario, Lexington and Shelby too?", "acceptedAnswer": {"@type": "Answer", "text": "Yes \u2014 same price, same $75 travel on one-time jobs, no travel on recurring. Each has its own page: Ontario, Lexington, Shelby."}}, {"@type": "Question", "name": "Are you a member of the Richland Area Chamber?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. We\u2019re also members of the Crawford County Chamber in Bucyrus."}}]}</script>
 </head>
 <body>
 
@@ -821,7 +824,7 @@
       <a href="/pricing/#estimate"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2" stroke="currentColor" stroke-width="1.8"/><path d="M7 8h4M7 12h4M7 16h4M15 8h2M15 12h2M15 16h2" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>Office pickups</a>
       <a href="/pricing/#estimate"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="5" y="3" width="14" height="18" rx="2" stroke="currentColor" stroke-width="1.8"/><path d="M8 7h8M8 12h2M12 12h2M16 12h0M8 16h2M12 16h2M16 16h0" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>Get a price</a>
       <a href="/service-area/" aria-current="page"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 22s7-6.2 7-12a7 7 0 1 0-14 0c0 5.8 7 12 7 12z" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="10" r="2.4" stroke="currentColor" stroke-width="1.8"/></svg>Serve my town?</a>
-      <a href="/shred-days/"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2" stroke="currentColor" stroke-width="1.8"/><path d="M3 10h18M8 3v4M16 3v4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>Host a Shred Day</a>
+      <a href="/shred-days/#upcoming" class="chip-hot"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2" stroke="currentColor" stroke-width="1.8"/><path d="M3 10h18M8 3v4M16 3v4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>Free Shred Day &middot; Oct 20</a>
       <a href="/compliance/"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 2l8 3v6c0 5-3.5 9.5-8 11-4.5-1.5-8-6-8-11V5l8-3z" stroke="currentColor" stroke-width="1.8"/></svg>Rules for my business</a>
     </div>
   </div>
@@ -871,6 +874,27 @@
     </div>
   </section>
 
+
+  <section class="block">
+    <div class="wrap two-col" style="align-items:start;">
+      <div>
+        <h2 style="font-size:1.5rem;">Shredding in Mansfield: how it usually goes</h2>
+        <p>Most of our Mansfield work is in two places: the hospital corridor along Glessner and Park Avenue West, and the offices downtown around the courthouse and the Richland County administration building. Medical and dental practices, law firms, title agencies, CPAs, insurance agents &mdash; the businesses that are legally required to destroy records and legally required to prove it.</p><p>The rest is Ontario&rsquo;s retail and medical strip along Lexington&ndash;Springmill Road, the manufacturers on the north and east sides of town, and a steady run of homes in Woodland, Lexington and Bellville where someone has finally opened the filing cabinet in the basement.</p><p>We&rsquo;re 20 minutes from Mansfield on US-30. For a locked console that fills up early, that&rsquo;s the difference between &ldquo;Tuesday&rdquo; and &ldquo;our truck is in your area on the 14th.&rdquo;</p>
+        <h2 style="font-size:1.5rem; margin-top:28px;">What Mansfield customers typically pay</h2>
+        <div style="overflow-x:auto;">
+          <table class="retention">
+            <thead><tr><th>Job</th><th>Price from our rate sheet</th></tr></thead>
+            <tbody><tr><td>A dental office, one console, emptied monthly</td><td><strong>$80 a month, container included, surcharge on &mdash; $65 when it&rsquo;s off</strong></td></tr><tr><td>A law firm moving out of a Park Ave West suite, 40 boxes</td><td><strong>$334 plus $75 travel and the surcharge &mdash; done in under an hour, certificate in hand</strong></td></tr><tr><td>A Woodland homeowner, 8 boxes from the basement</td><td><strong>$78 plus $75 travel &mdash; we carry them up the stairs for $1 a box per flight</strong></td></tr></tbody>
+          </table>
+        </div>
+        <p style="font-size:.9rem; color:var(--slate); margin-top:10px;">$10 a box, $8 after the seventh, $75 flat travel, and a $15 fuel surcharge only while regional diesel is above $5.80. Every number is on the <a href="/pricing/">pricing page</a>, and the <a href="/pricing/#estimate">calculator</a> gives you the exact total.</p>
+      </div>
+      <div>
+        <h2 style="font-size:1.5rem;">Mansfield questions</h2>
+        <div class="faq-list"><details class="faq-item"><summary>Do you have a Mansfield office?<span class="plus" aria-hidden="true"></span></summary><p class="faq-a">No &mdash; we&rsquo;re 100% mobile, based in Galion, 20 minutes west. The truck is the office. There&rsquo;s nothing to drive to, and your paper never goes anywhere to be shredded later.</p></details><details class="faq-item"><summary>How fast can you get to Mansfield?<span class="plus" aria-hidden="true"></span></summary><p class="faq-a">Usually same-day or next-day. Recurring consoles are on a set schedule, and if one fills early we add a stop.</p></details><details class="faq-item"><summary>Do you serve Ontario, Lexington and Shelby too?<span class="plus" aria-hidden="true"></span></summary><p class="faq-a">Yes &mdash; same price, same $75 travel on one-time jobs, no travel on recurring. Each has its own page: <a href="/paper-shredding-ontario-oh/">Ontario</a>, <a href="/paper-shredding-lexington-oh/">Lexington</a>, <a href="/paper-shredding-shelby-oh/">Shelby</a>.</p></details><details class="faq-item"><summary>Are you a member of the Richland Area Chamber?<span class="plus" aria-hidden="true"></span></summary><p class="faq-a">Yes. We&rsquo;re also members of the Crawford County Chamber in Bucyrus.</p></details></div>
+      </div>
+    </div>
+  </section>
   <section class="block tight">
     <div class="wrap">
       <h2 style="font-size:1.3rem;">Towns we serve around Mansfield</h2>
@@ -938,6 +962,7 @@
         <li><a href="/pricing/#volume">How Much Do I Have?</a></li>
         <li><a href="/pricing/#calculator">Cost of Shredding It Yourself</a></li>
         <li><a href="/what-to-shred/">What to Shred &amp; What to Keep</a></li>
+        <li><a href="/home-shredder-vs-professional/">Home Shredder vs. Professional</a></li>
         <li><a href="/compliance/">Compliance &amp; Privacy Laws</a></li>
         <li><a href="/case-studies/">Case Studies</a></li>
         <li><a href="/certificate-of-destruction/">Certificate of Destruction</a></li>
